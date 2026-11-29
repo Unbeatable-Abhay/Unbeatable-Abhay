@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> **Setup:** What are bits?
+> "The only problem we really have is we think we're not supposed to have problems! Problems call us to higher level- - face & solve them now!"
 >
-> **Punchline:** *Tiny things left when you drop your computer down the stairs.*
+> — **Tony Robbins**
 <!-- END_DAILY_QUOTE -->
 
 ---
