@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "The only problem we really have is we think we're not supposed to have problems! Problems call us to higher level- - face & solve them now!"
+> "To handle yourself, use your head; to handle others, use your heart."
 >
-> — **Tony Robbins**
+> — **Eleanor Roosevelt**
 <!-- END_DAILY_QUOTE -->
 
 ---
