@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "To handle yourself, use your head; to handle others, use your heart."
+> "The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be."
 >
-> — **Eleanor Roosevelt**
+> — *Programming Joke*
 <!-- END_DAILY_QUOTE -->
 
 ---
