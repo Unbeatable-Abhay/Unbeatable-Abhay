@@ -92,10 +92,7 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> ""Honey, go to the store and buy some eggs."
-"OK."
-"Oh and while you're there, get some milk."
-He never returned."
+> "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does."
 >
 > — *Programming Joke*
 <!-- END_DAILY_QUOTE -->
