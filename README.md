@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "The road to success is always under construction.."
+> "In order to be irreplaceable one must always be different."
 >
-> — **Lily Tomlin**
+> — **Coco Chanel**
 <!-- END_DAILY_QUOTE -->
 
 ---
