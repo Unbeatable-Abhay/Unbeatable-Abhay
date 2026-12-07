@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "In order to be irreplaceable one must always be different."
+> "Surround yourself with only people who are going to lift you higher."
 >
-> — **Coco Chanel**
+> — **Oprah Winfrey**
 <!-- END_DAILY_QUOTE -->
 
 ---
