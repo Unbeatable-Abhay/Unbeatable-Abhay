@@ -92,9 +92,11 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "Surround yourself with only people who are going to lift you higher."
+> "A guy walks into a bar and asks for 1.4 root beers.
+The bartender says "I'll have to charge you extra, that's a root beer float".
+The guy says "In that case, better make it a double.""
 >
-> — **Oprah Winfrey**
+> — *Programming Joke*
 <!-- END_DAILY_QUOTE -->
 
 ---
