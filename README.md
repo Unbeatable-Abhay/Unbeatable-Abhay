@@ -92,11 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "A guy walks into a bar and asks for 1.4 root beers.
-The bartender says "I'll have to charge you extra, that's a root beer float".
-The guy says "In that case, better make it a double.""
+> **Setup:** Why do Java programmers hate communism?
 >
-> — *Programming Joke*
+> **Punchline:** *They don't want to live in a classless society.*
 <!-- END_DAILY_QUOTE -->
 
 ---
