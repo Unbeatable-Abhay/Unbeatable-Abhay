@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> **Setup:** Why do Java programmers hate communism?
+> "The most efficient way of rendering the poor harmless is to teach them to want to imitate the rich."
 >
-> **Punchline:** *They don't want to live in a classless society.*
+> — **Carlos Ruiz Zafon**
 <!-- END_DAILY_QUOTE -->
 
 ---
