@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "The most efficient way of rendering the poor harmless is to teach them to want to imitate the rich."
+> **Setup:** Why did the web developer walk out of a resturant in disgust?
 >
-> — **Carlos Ruiz Zafon**
+> **Punchline:** *The seating was laid out in tables.*
 <!-- END_DAILY_QUOTE -->
 
 ---
