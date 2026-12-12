@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> **Setup:** Why did the web developer walk out of a resturant in disgust?
+> "Get mad, then get over it."
 >
-> **Punchline:** *The seating was laid out in tables.*
+> — **Colin Powell**
 <!-- END_DAILY_QUOTE -->
 
 ---
