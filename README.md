@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "Get mad, then get over it."
+> "It does not matter how slowly you go as long as you do not stop."
 >
-> — **Colin Powell**
+> — **Colin R. Davis**
 <!-- END_DAILY_QUOTE -->
 
 ---
