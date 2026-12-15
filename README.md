@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "To be of use to the world is the only way to be happy."
+> "Java is like Alzheimer's, it starts off slow, but eventually, your memory is gone."
 >
-> — **Hans Christian Andersen**
+> — *Programming Joke*
 <!-- END_DAILY_QUOTE -->
 
 ---
