@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "Java is like Alzheimer's, it starts off slow, but eventually, your memory is gone."
+> "First say to yourself what you would be; and then do what you have to do."
 >
-> — *Programming Joke*
+> — **Epictetus**
 <!-- END_DAILY_QUOTE -->
 
 ---
