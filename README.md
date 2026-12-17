@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "First say to yourself what you would be; and then do what you have to do."
+> "You can easily judge the character of a man by how he treats those who can do nothing for him."
 >
-> — **Epictetus**
+> — **Simon Sinek**
 <!-- END_DAILY_QUOTE -->
 
 ---
