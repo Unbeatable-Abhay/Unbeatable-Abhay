@@ -92,9 +92,13 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "You can easily judge the character of a man by how he treats those who can do nothing for him."
+> "Knock knock.
+Who's there?
+Recursion.
+Recursion who?
+Knock knock."
 >
-> — **Simon Sinek**
+> — *Programming Joke*
 <!-- END_DAILY_QUOTE -->
 
 ---
