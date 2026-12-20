@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "Today I learned that changing random stuff until your program works is "hacky" and a "bad coding practice" but if you do it fast enough it's "Machine Learning" and pays 4x your current salary."
+> **Setup:** Why does no one like SQLrillex?
 >
-> — *Programming Joke*
+> **Punchline:** *He keeps dropping the database.*
 <!-- END_DAILY_QUOTE -->
 
 ---
