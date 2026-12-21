@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> **Setup:** Why does no one like SQLrillex?
+> "Find the game where you can win, and then commit your life to playing it; and play to win."
 >
-> **Punchline:** *He keeps dropping the database.*
+> — **Robert Kiyosaki**
 <!-- END_DAILY_QUOTE -->
 
 ---
