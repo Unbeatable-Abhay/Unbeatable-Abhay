@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "Find the game where you can win, and then commit your life to playing it; and play to win."
+> "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science."
 >
-> — **Robert Kiyosaki**
+> — *Programming Joke*
 <!-- END_DAILY_QUOTE -->
 
 ---
