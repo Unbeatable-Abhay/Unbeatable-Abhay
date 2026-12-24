@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "Debugging: Removing the needles from the haystack."
+> **Setup:** Why did the functional programmer get thrown out of school?
 >
-> — *Programming Joke*
+> **Punchline:** *Because he refused to take classes.*
 <!-- END_DAILY_QUOTE -->
 
 ---
