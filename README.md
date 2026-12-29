@@ -92,9 +92,9 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "If the happiness and prosperity of other people depend on you, you have nothing to fear anymore."
+> "It's your life; you don't need someone's permission to live the life you want. Be brave to live from your heart."
 >
-> — **Robert Greene**
+> — **Roy T. Bennett**
 <!-- END_DAILY_QUOTE -->
 
 ---
