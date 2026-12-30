@@ -92,9 +92,12 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "It's your life; you don't need someone's permission to live the life you want. Be brave to live from your heart."
+> "Judge: "I sentence you to the maximum punishment..."
+Me (thinking): "Please be death, please be death..."
+Judge: "Learn Java!"
+Me: "Damn.""
 >
-> — **Roy T. Bennett**
+> — *Programming Joke*
 <!-- END_DAILY_QUOTE -->
 
 ---
