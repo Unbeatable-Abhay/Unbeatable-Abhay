@@ -92,7 +92,7 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "Your momma is so fat, you need to switch to NTFS to store a picture of her."
+> "The generation of random numbers is too important to be left to chance."
 >
 > — *Programming Joke*
 <!-- END_DAILY_QUOTE -->
