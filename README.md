@@ -92,7 +92,7 @@ I'm **Abhay**, a **Computer Science & AI Student** and passionate **Python Devel
 ---
 
 <!-- START_DAILY_QUOTE -->
-> "The generation of random numbers is too important to be left to chance."
+> "Your mama's so FAT she can't save files bigger than 4GB."
 >
 > — *Programming Joke*
 <!-- END_DAILY_QUOTE -->
